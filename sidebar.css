@@ -1,0 +1,68 @@
+.sidebar{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  top: 55px;
+  width: 72px;
+  background-color: white;
+  z-index: 105;
+  padding-top: 5px;
+}
+
+
+
+
+.sidebar-link{
+  height: 76px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.sidebar-link:hover{
+  background-color: rgb(228, 224, 224);
+}
+
+
+.sidebar img{
+  height: 25px;
+}
+
+
+
+.text{
+  font-family: roboto, arial;
+  font-size: 10px;
+  font-weight: 550;
+  margin-left: 23px;
+  margin-top: -20px;
+}
+
+
+.text-2{
+  font-family: roboto, arial;
+  font-size: 10px;
+  font-weight: 550;
+  margin-left: 8px;
+  margin-top: -20px;
+}
+
+
+.text-3{
+  font-family: roboto, arial;
+  font-size: 10px;
+  font-weight: 550;
+  margin-left: 17px;
+  margin-top: -20px;
+}
+
+
+.text-4{
+  font-family: roboto, arial;
+  font-size: 10px;
+  font-weight: 550;
+  margin-left: 2px;
+  margin-top: -20px;
+}
